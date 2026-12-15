@@ -47,6 +47,12 @@ adb shell am start -n com.versedaily.app/.MainActivity
 
 To build from source, place the released `bible.db` at `app/src/main/assets/databases/bible.db` or run `python3 tools/build_content_db.py` first.
 
+## Privacy policy
+
+Public privacy policy page (for Google Play Console): https://kmrityunjay19.github.io/verse-daily/privacy/
+
+Source: `docs/privacy/index.html`. The app is offline and collects no personal data.
+
 ## Content and import
 
 - Bundled read-only SQLite: `app/src/main/assets/databases/bible.db` (~148 MB; 15 translations, 13 languages, 466,311 verses, 366 daily rows).
