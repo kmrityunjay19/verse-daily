@@ -54,6 +54,6 @@ To build from source, place the released `bible.db` at `app/src/main/assets/data
 - Add a translation: `python3 tools/import_translation.py --help` (see `docs/03_architecture_data_model.md` §6), bump `BibleContentStore.CONTENT_VERSION` (now 2), rebuild.
 - In-app license/attribution list: Settings → Translations and licenses.
 
-Developer: **Mrityunjay Kumar** — [GitHub](https://github.com/kmrityunjay19) · [LinkedIn](https://www.linkedin.com/in/kmrityunjay19/) · [kmrityunjay56@gmail.com](mailto:kmrityunjay56@gmail.com). For any issue or suggestion, reach out by email.
+Developer: **Mrityunjay Kumar** — [GitHub](https://github.com/kmrityunjay19). For any issue or suggestion, reach out by email at [kmrityunjay56@gmail.com](mailto:kmrityunjay56@gmail.com).
 
 License: English KJV, ASV and WEB are public domain. The Indian translations (Indian Revised Version in 11 languages and the Urdu Open Contemporary Version) are CC BY-SA 4.0 from eBible.org; attribution is shown in-app. No other language groups are bundled. No code, artwork, fonts, content or endpoints from the original APK are reused.

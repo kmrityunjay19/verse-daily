@@ -37,7 +37,6 @@ import androidx.compose.material.icons.filled.ChevronRight
 import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.Description
-import androidx.compose.material.icons.filled.Email
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.NotificationsActive
@@ -47,7 +46,6 @@ import androidx.compose.material.icons.filled.TextFields
 import androidx.compose.material.icons.filled.Translate
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.WbSunny
-import androidx.compose.material.icons.filled.Work
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -420,36 +418,18 @@ fun SettingsScreen(
                         Column(Modifier.weight(1f)) {
                             Text("Developed by", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             Text("Mrityunjay Kumar", style = MaterialTheme.typography.titleMedium)
-                            Text(
-                                "Verse Daily is designed and developed by Mrityunjay Kumar.",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
                         }
                     }
-                    Spacer(Modifier.height(12.dp))
+                    Spacer(Modifier.height(10.dp))
                     ContactLinkRow(
                         icon = Icons.Default.Code,
                         label = "GitHub",
                         value = "github.com/kmrityunjay19",
                         onClick = { openExternal(context, "https://github.com/kmrityunjay19") },
                     )
-                    Spacer(Modifier.height(8.dp))
-                    ContactLinkRow(
-                        icon = Icons.Default.Work,
-                        label = "LinkedIn",
-                        value = "linkedin.com/in/kmrityunjay19",
-                        onClick = { openExternal(context, "https://www.linkedin.com/in/kmrityunjay19/") },
-                    )
-                    Spacer(Modifier.height(8.dp))
-                    ContactLinkRow(
-                        icon = Icons.Default.Email,
-                        label = "Email",
-                        value = "kmrityunjay56@gmail.com",
-                        onClick = { openExternal(context, "mailto:kmrityunjay56@gmail.com") },
-                    )
-                    Spacer(Modifier.height(12.dp))
+                    Spacer(Modifier.height(10.dp))
                     Surface(
+                        onClick = { openExternal(context, "mailto:kmrityunjay56@gmail.com") },
                         shape = RoundedCornerShape(16.dp),
                         color = MaterialTheme.colorScheme.secondaryContainer,
                         modifier = Modifier.fillMaxWidth(),
@@ -482,12 +462,6 @@ fun SettingsScreen(
                 Spacer(Modifier.width(8.dp))
                 Text("Translations and licenses")
             }
-            Spacer(Modifier.height(8.dp))
-            Text(
-                "To add a translation, use tools/import_translation.py and rebuild the app. See docs/03_architecture_data_model.md.",
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
         }
     }
 
