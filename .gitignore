@@ -1,0 +1,24 @@
+# Gradle / Android build output
+.gradle/
+.kotlin/
+app/build/
+build/
+captures/
+*.iml
+.idea/
+local.properties
+
+# Tool / editor state
+.freebuff/
+.DS_Store
+*.swp
+
+# Python cache
+__pycache__/
+*.pyc
+tools/.cache/
+
+# Large binaries (published as GitHub Release assets instead of git files;
+# GitHub rejects files larger than 100 MB)
+app/src/main/assets/databases/bible.db
+dist/*.apk

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Verse Daily</string>
+    <string name="notification_channel_name">Daily verse reminder</string>
+    <string name="notification_channel_description">A local reminder with today\'s verse. No internet connection is used.</string>
+</resources>
