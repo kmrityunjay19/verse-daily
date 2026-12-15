@@ -53,6 +53,12 @@ Public privacy policy page (for Google Play Console): https://kmrityunjay19.gith
 
 Source: `docs/privacy/index.html`. The app is offline and collects no personal data.
 
+## Google Play listing kit
+
+Ready-to-paste store text, declarations and asset specs: [store/play-store-listing.md](store/play-store-listing.md)
+
+Play-ready graphics in `store/assets/`: app icon (512×512), feature graphic (1024×500), and three phone screenshots (1080×1920).
+
 ## Content and import
 
 - Bundled read-only SQLite: `app/src/main/assets/databases/bible.db` (~148 MB; 15 translations, 13 languages, 466,311 verses, 366 daily rows).
