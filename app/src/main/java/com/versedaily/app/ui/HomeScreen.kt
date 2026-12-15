@@ -13,6 +13,7 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.shrinkVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -32,7 +33,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.AutoAwesome
-import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.CalendarMonth
 import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material.icons.filled.Favorite
@@ -65,10 +65,12 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.versedaily.app.R
 import com.versedaily.app.data.DailyVerseUi
 import com.versedaily.app.domain.DailyVerseSchedule
 import java.time.LocalDate
@@ -129,12 +131,10 @@ fun HomeScreen(
                     )
                 }
             }
-            SoftIcon(
-                icon = Icons.Default.AutoStories,
-                contentColor = MaterialTheme.colorScheme.primary,
-                background = MaterialTheme.colorScheme.primaryContainer,
-                size = 46.dp,
-                iconSize = 23.dp,
+            Image(
+                painter = painterResource(R.drawable.ic_app_logo),
+                contentDescription = "Verse Daily logo",
+                modifier = Modifier.size(46.dp),
             )
         }
         Spacer(Modifier.height(18.dp))

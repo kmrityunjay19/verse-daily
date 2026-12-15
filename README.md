@@ -11,7 +11,7 @@ Package: `com.versedaily.app` · version 1.0.0 (1) · minSdk 24 · targetSdk 35 
 
 ## UI (redesigned)
 
-Modern Material 3 / Jetpack Compose interface with the same core features: indigo/violet palette with amber and teal accents, gradient daily-verse hero card with animated heart/copy/share and "Read" pill, floating pill bottom navigation (Home, Bible, Search, Saved, Settings), card-based Reader with verse-number badges and highlight, two-step bottom-sheet language/translation picker, bottom-sheet OT/NT book and chapter picker, verse action sheet (Save/Copy/Share), swipe-to-delete saved verse cards, custom reminder time dialog, Scrollable Settings with segmented System/Light/Dark theme selector and live font preview, and full light/dark themes. See `docs/screenshots/` for the redesigned screens.
+Modern Material 3 / Jetpack Compose interface with the same core features: indigo/violet palette with amber and teal accents, gradient daily-verse hero card with animated heart/copy/share and "Read" pill, floating pill bottom navigation (Home, Bible, Search, Saved, Settings), card-based Reader with verse-number badges and highlight, two-step bottom-sheet language/translation picker, bottom-sheet OT/NT book and chapter picker, verse action sheet (Save/Copy/Share), swipe-to-delete saved verse cards, custom reminder time dialog, Scrollable Settings with segmented System/Light/Dark theme selector and live font preview, and full light/dark themes. The app logo is a navy tile with a gold cross, open book and arc; it is used for the adaptive launcher icon and in the Home and About headers. See `docs/screenshots/` for the redesigned screens.
 
 ## Deliverables
 

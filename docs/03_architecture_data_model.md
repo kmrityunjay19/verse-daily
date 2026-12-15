@@ -31,7 +31,7 @@ app/src/main/java/com/versedaily/app/
   notify/  NotificationHelper.kt, DailyVerseScheduler.kt, DailyVerseReceiver.kt, BootReceiver.kt
   ui/      AppViewModel.kt, Theme.kt, Components.kt, VerseDailyRoot.kt,
            HomeScreen.kt, ReaderScreen.kt, SearchScreen.kt, SavedScreen.kt, SettingsScreen.kt
-app/src/main/res/{values/*,drawable/ic_launcher.xml,drawable/ic_notification.xml}
+app/src/main/res/{values/*,drawable/ic_notification.xml,drawable-nodpi/ic_app_logo.png,drawable-nodpi/ic_launcher_foreground.png,mipmap-*/ic_launcher*.png,mipmap-anydpi-v26/ic_launcher*.xml}
 app/src/test/java/com/versedaily/app/domain/FallbackResolverTest.kt
 tools/build_content_db.py, tools/daily_verses.json, tools/import_translation.py
 docs/, dist/
